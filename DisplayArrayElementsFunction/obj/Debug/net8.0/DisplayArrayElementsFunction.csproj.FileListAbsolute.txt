@@ -1,0 +1,14 @@
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/obj/Debug/net8.0/DisplayArrayElementsFunction.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/obj/Debug/net8.0/DisplayArrayElementsFunction.AssemblyInfoInputs.cache
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/obj/Debug/net8.0/DisplayArrayElementsFunction.AssemblyInfo.cs
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/obj/Debug/net8.0/DisplayArrayElementsFunction.csproj.CoreCompileInputs.cache
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/bin/Debug/net8.0/DisplayArrayElementsFunction
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/bin/Debug/net8.0/DisplayArrayElementsFunction.deps.json
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/bin/Debug/net8.0/DisplayArrayElementsFunction.runtimeconfig.json
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/bin/Debug/net8.0/DisplayArrayElementsFunction.dll
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/bin/Debug/net8.0/DisplayArrayElementsFunction.pdb
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/obj/Debug/net8.0/DisplayArrayElementsFunction.dll
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/obj/Debug/net8.0/refint/DisplayArrayElementsFunction.dll
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/obj/Debug/net8.0/DisplayArrayElementsFunction.pdb
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/obj/Debug/net8.0/DisplayArrayElementsFunction.genruntimeconfig.cache
+/Users/arnold/RiderProjects/Week7Functions/DisplayArrayElementsFunction/obj/Debug/net8.0/ref/DisplayArrayElementsFunction.dll

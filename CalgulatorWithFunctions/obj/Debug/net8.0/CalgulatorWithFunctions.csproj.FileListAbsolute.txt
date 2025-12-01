@@ -1,0 +1,14 @@
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/bin/Debug/net8.0/CalgulatorWithFunctions
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/bin/Debug/net8.0/CalgulatorWithFunctions.deps.json
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/bin/Debug/net8.0/CalgulatorWithFunctions.runtimeconfig.json
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/bin/Debug/net8.0/CalgulatorWithFunctions.dll
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/bin/Debug/net8.0/CalgulatorWithFunctions.pdb
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/obj/Debug/net8.0/CalgulatorWithFunctions.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/obj/Debug/net8.0/CalgulatorWithFunctions.AssemblyInfoInputs.cache
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/obj/Debug/net8.0/CalgulatorWithFunctions.AssemblyInfo.cs
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/obj/Debug/net8.0/CalgulatorWithFunctions.csproj.CoreCompileInputs.cache
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/obj/Debug/net8.0/CalgulatorWithFunctions.dll
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/obj/Debug/net8.0/refint/CalgulatorWithFunctions.dll
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/obj/Debug/net8.0/CalgulatorWithFunctions.pdb
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/obj/Debug/net8.0/CalgulatorWithFunctions.genruntimeconfig.cache
+/Users/arnold/RiderProjects/Week7Functions/CalgulatorWithFunctions/obj/Debug/net8.0/ref/CalgulatorWithFunctions.dll
